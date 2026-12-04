@@ -1,7 +1,7 @@
 {
   "leak-ledger": {
     "title": "Leak Ledger",
-    "description": "A weekly roundup of leaked documents, images and video, and what each one shows about tracing a copy.",
+    "description": "A weekly roundup of leaked documents and images, and what each one shows about tracing a copy.",
     "cadence": "weekly",
     "author": "whistler"
   }
