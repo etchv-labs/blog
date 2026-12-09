@@ -1,0 +1,30 @@
+---
+title: "Leak Ledger: An RNC memo and a judge's confidential memo leaked, week of November 30"
+description: "An RNC planning memo, a judge's memo that ended up at the Justice Department, and an audio clip shared online: what each says about tracing a copy."
+date: 2026-12-05
+author: whistler
+category: company-news
+tags: [leaks, insider-threat]
+series: leak-ledger
+cta: detect
+---
+
+Leak Ledger is our weekly roundup of leaked documents, images and video. Three stories this week: a party memo a reporter reviewed, a court filing about how a judge's memo left the judiciary, and an audio clip shared online.
+
+<Roundup>
+  <Item headline="An internal RNC memo on losing male voters reaches Semafor" date="2026-12-03" source="https://www.semafor.com/article/12/03/2026/rnc-warns-exodus-of-male-voters-poses-significant-challenge-for-republicans" sourceName="Semafor">
+    Semafor reviewed a 15-page planning document, described as a letter from RNC Chair Joe Gruters, that ends by asking committee members for their input. A memo written for a defined membership is the kind of file a per-recipient watermark suits. "Reviewed by" doesn't say whether Semafor held the file or was shown it, and only a copy that surfaces can be checked.
+  </Item>
+  <Item headline="A judge says his confidential memo to Eighth Circuit judges reached the Justice Department without his permission" date="2026-12-04" source="https://storage.courtlistener.com/recap/gov.uscourts.mdd.589465/gov.uscourts.mdd.589465.52.1.pdf" sourceName="CourtListener">
+    In a declaration filed in a FOIA case, Chief Judge Roberto Lange says the March 2025 memo he wrote was sent to all judges in the Eighth Circuit and that he never authorized sharing it with the Justice Department; he says the judiciary's Administrative Office could not identify how the memo left the judiciary. A memo sent to a fixed list of judges is the textbook case: had each copy carried its own watermark, the file the department holds could be matched to one recipient's copy. That identifies a copy, not who passed it on.
+  </Item>
+  <Item headline="UMass places coach Frank Martin on leave after an audio clip is shared online" date="2026-12-04" source="https://www.cbsnews.com/boston/news/frank-martin-umass-basketball-coach-leave/" sourceName="CBS News">
+    CBS Boston reports that a profanity-laced audio clip, allegedly of Martin, was shared online, and that UMass did not say whether it was the reason for his leave. A watermark doesn't cover audio or a recording someone makes themselves, so it would have nothing to say here.
+  </Item>
+</Roundup>
+
+## Why it matters
+
+Two of this week's three stories turn on a memo written for a known group: RNC members and the judges of one circuit. The judge's memo shows why that matters. More than a year after it reached the Justice Department, a court filing says neither the judiciary nor the department could establish how it got there. The third story shows a limit: we don't watermark audio, so a leaked clip carries nothing for detection to read.
+
+When each recipient gets a copy with its own invisible watermark, [detection](/docs/api/detect) reads the unique forensic ID from a leaked file, and you match it to the recipient you recorded. That covers images, PDFs, and Word and PowerPoint files. It doesn't cover audio, retyped or relayed text, or information someone passes on without sharing a file, and it doesn't stop a leak. Our [guide to invisible watermarking](/resources/invisible-watermarking) covers where it works and where it doesn't.
